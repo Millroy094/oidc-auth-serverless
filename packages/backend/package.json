@@ -12,7 +12,7 @@
   "license": "ISC",
   "devDependencies": {
     "@types/aws-lambda": "^8.10.164",
-    "@types/body-parser": "^1.19.6",
+    "@types/body-parser": "^2.2.0",
     "@types/cookie-parser": "^1.4.10",
     "@types/express": "^5.0.6",
     "@types/lodash": "^4.17.27",
@@ -22,7 +22,7 @@
     "esbuild": "^0.28.2",
     "node-jose": "^2.2.0",
     "tsx": "^4.23.15",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   },
   "dependencies": {
     "@aws-lambda-powertools/logger": "^2.36.0",
